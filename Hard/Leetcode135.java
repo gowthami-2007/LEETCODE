@@ -24,5 +24,5 @@ class Solution {
             res += candies[i];
         }
         return res;
-    }
+}
 } 
